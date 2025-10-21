@@ -1,0 +1,19 @@
+{
+  "model": {
+    "name": "gpt-3.5-turbo",
+    "temperature": 0.7,
+    "max_tokens": 2000
+  },
+  "agent": {
+    "verbose": true,
+    "max_iterations": 5
+  },
+  "api": {
+    "timeout": 30,
+    "retry_attempts": 3
+  },
+  "ui": {
+    "language": "zh-CN",
+    "theme": "dark"
+  }
+}
